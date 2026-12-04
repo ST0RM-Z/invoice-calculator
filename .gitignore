@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# deps / env
+node_modules/
+.env
+.env.*
+!.env.example
+
+AUDIT_LOG.md
